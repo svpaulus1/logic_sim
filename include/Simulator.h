@@ -32,6 +32,7 @@
 #include "Mux.h"
 #include "Net.h"
 #include "Register.h"
+#include "SegmentDisplay.h"
 #include "Shifter.h"
 #include "Types.h"
 
@@ -260,6 +261,24 @@ public:
                           std::size_t size,
                           std::string name = "",
                           Register::Edge edge = Register::Edge::Rising);
+
+    /**
+     * @brief Adds a 7-segment display, or an 8-segment one with a decimal
+     *        point.
+     *
+     * Pins: inputs {A, B, C, D, E, F, G}, then DP if @p decimal_point is
+     * set; no outputs. See SegmentDisplay.
+     *
+     * @param inputs        Segment pins; trailing ones may be omitted.
+     * @param name          Instance name; generated ("sevenseg7" or
+     *                      "eightseg7") if empty.
+     * @param decimal_point false: 7 segments; true: 8, the last being DP.
+     * @return The new display, owned by this Simulator.
+     * @throws std::invalid_argument on too many pins or a foreign net.
+     */
+    SegmentDisplay& addSegmentDisplay(std::vector<Net*> inputs,
+                                      std::string name = "",
+                                      bool decimal_point = false);
 
     /**
      * @brief Adds an Input: a source whose value is changed with setInput()
