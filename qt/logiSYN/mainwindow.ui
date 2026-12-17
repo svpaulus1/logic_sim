@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QStackedWidget" name="stackedWidget">
+    <property name="geometry">
+     <rect>
+      <x>-1</x>
+      <y>-1</y>
+      <width>801</width>
+      <height>571</height>
+     </rect>
+    </property>
+    <widget class="QWidget" name="home">
+     <widget class="Nameplate" name="label">
+      <property name="geometry">
+       <rect>
+        <x>40</x>
+        <y>36</y>
+        <width>440</width>
+        <height>78</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>30</pointsize>
+       </font>
+      </property>
+      <property name="text">
+       <string>LOGI-SYN v0.1</string>
+      </property>
+     </widget>
+     <widget class="QWidget" name="layoutWidget">
+      <property name="geometry">
+       <rect>
+        <x>600</x>
+        <y>310</y>
+        <width>170</width>
+        <height>220</height>
+       </rect>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout">
+       <item>
+        <widget class="KeyButton" name="sandbox_button">
+         <property name="text">
+          <string>sandbox</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="KeyButton" name="settings_button">
+         <property name="text">
+          <string>settings</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="KeyButton" name="info_button">
+         <property name="text">
+          <string>info</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="KeyButton" name="quit_button">
+         <property name="text">
+          <string>quit</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="info"/>
+    <widget class="QWidget" name="settings"/>
+   </widget>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>KeyButton</class>
+   <extends>QPushButton</extends>
+   <header>keybutton.h</header>
+  </customwidget>
+  <customwidget>
+   <class>Nameplate</class>
+   <extends>QLabel</extends>
+   <header>faceplate.h</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>
