@@ -280,6 +280,7 @@ public:
                                       std::string name = "",
                                       bool decimal_point = false);
 
+    /**
      * @brief Adds an Input: a source whose value is changed with setInput()
      *        or scheduleInput().
      *
