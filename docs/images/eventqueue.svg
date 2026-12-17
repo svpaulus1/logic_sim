@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker></defs>
+<rect width="1600" height="1000" fill="#ffffff"/>
+<text x="60.0" y="64.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="32" font-weight="700" fill="#111827" text-anchor="start">How the EventQueue works</text>
+<text x="60.0" y="98.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#6b7280" text-anchor="start">A timing wheel (calendar queue) of timesteps, where every timestep holds one bucket of events per region.  Example: 8-slot wheel, now = 12.</text>
+<circle cx="1150" cy="58" r="8" fill="#2563eb"/>
+<text x="1166.0" y="64.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#111827" text-anchor="start">Active</text>
+<circle cx="1280" cy="58" r="8" fill="#d97706"/>
+<text x="1296.0" y="64.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#111827" text-anchor="start">Update</text>
+<circle cx="1410" cy="58" r="8" fill="#059669"/>
+<text x="1426.0" y="64.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#111827" text-anchor="start">Monitor</text>
+<path d="M542.5,312.0 L690,150 L690,690 L542.5,488.0 Z" fill="#eef2ff" opacity="0.7"/>
+<line x1="542.5" y1="312.0" x2="690" y2="150" stroke="#a5b4fc" stroke-width="1.5"/>
+<line x1="542.5" y1="488.0" x2="690" y2="690" stroke="#a5b4fc" stroke-width="1.5"/>
+<path d="M542.5,488.0 A230,230 0 0 1 418.0,612.5 L375.9,510.9 A120,120 0 0 0 440.9,445.9 Z" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<path d="M418.0,612.5 A230,230 0 0 1 242.0,612.5 L284.1,510.9 A120,120 0 0 0 375.9,510.9 Z" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<path d="M242.0,612.5 A230,230 0 0 1 117.5,488.0 L219.1,445.9 A120,120 0 0 0 284.1,510.9 Z" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<path d="M117.5,488.0 A230,230 0 0 1 117.5,312.0 L219.1,354.1 A120,120 0 0 0 219.1,445.9 Z" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<path d="M117.5,312.0 A230,230 0 0 1 242.0,187.5 L284.1,289.1 A120,120 0 0 0 219.1,354.1 Z" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<path d="M242.0,187.5 A230,230 0 0 1 418.0,187.5 L375.9,289.1 A120,120 0 0 0 284.1,289.1 Z" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<path d="M418.0,187.5 A230,230 0 0 1 542.5,312.0 L440.9,354.1 A120,120 0 0 0 375.9,289.1 Z" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<path d="M542.5,312.0 A230,230 0 0 1 542.5,488.0 L440.9,445.9 A120,120 0 0 0 440.9,354.1 Z" fill="#eef2ff" stroke="#111827" stroke-width="3.5"/>
+<text x="506.0" y="390.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">now = 12</text>
+<circle cx="476.0" cy="409.0" r="6" fill="#2563eb"/>
+<circle cx="491.0" cy="409.0" r="6" fill="#2563eb"/>
+<circle cx="506.0" cy="409.0" r="6" fill="#2563eb"/>
+<circle cx="521.0" cy="409.0" r="6" fill="#d97706"/>
+<circle cx="536.0" cy="409.0" r="6" fill="#d97706"/>
+<text x="506.0" y="438.0" font-family="'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6b7280" text-anchor="middle">slot 4</text>
+<text x="454.5" y="514.5" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="600" fill="#111827" text-anchor="middle">t = 13</text>
+<circle cx="447.0" cy="533.5" r="6" fill="#2563eb"/>
+<circle cx="462.0" cy="533.5" r="6" fill="#2563eb"/>
+<text x="454.5" y="562.5" font-family="'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6b7280" text-anchor="middle">slot 5</text>
+<text x="330.0" y="566.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="600" fill="#111827" text-anchor="middle">t = 14</text>
+<text x="330.0" y="614.0" font-family="'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6b7280" text-anchor="middle">slot 6</text>
+<text x="205.5" y="514.5" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="600" fill="#111827" text-anchor="middle">t = 15</text>
+<circle cx="205.5" cy="533.5" r="6" fill="#2563eb"/>
+<text x="205.5" y="562.5" font-family="'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6b7280" text-anchor="middle">slot 7</text>
+<text x="154.0" y="390.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="600" fill="#111827" text-anchor="middle">t = 16</text>
+<circle cx="146.5" cy="409.0" r="6" fill="#2563eb"/>
+<circle cx="161.5" cy="409.0" r="6" fill="#d97706"/>
+<text x="154.0" y="438.0" font-family="'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6b7280" text-anchor="middle">slot 0</text>
+<text x="205.5" y="265.5" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="600" fill="#111827" text-anchor="middle">t = 17</text>
+<text x="205.5" y="313.5" font-family="'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6b7280" text-anchor="middle">slot 1</text>
+<text x="330.0" y="214.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="600" fill="#111827" text-anchor="middle">t = 18</text>
+<text x="330.0" y="262.0" font-family="'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6b7280" text-anchor="middle">slot 2</text>
+<text x="454.5" y="265.5" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="600" fill="#111827" text-anchor="middle">t = 19</text>
+<text x="454.5" y="313.5" font-family="'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6b7280" text-anchor="middle">slot 3</text>
+<path d="M99.9,302.3 A250,250 0 0 1 232.3,169.9" fill="none" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+<text x="140.5" y="210.5" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#374151" text-anchor="end">time</text>
+<text x="330.0" y="394.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">8 slots</text>
+<text x="330.0" y="420.0" font-family="'DejaVu Sans Mono', monospace" font-size="15" font-weight="400" fill="#6b7280" text-anchor="middle">slot = t mod 8</text>
+<text x="330.0" y="440.0" font-family="'DejaVu Sans Mono', monospace" font-size="13" font-weight="400" fill="#6b7280" text-anchor="middle">(t &amp; 7)</text>
+<rect x="60" y="700" width="540" height="270" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="84.0" y="736.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">Overflow min-heap</text>
+<text x="84.0" y="760.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7280" text-anchor="start">events 8 or more ticks ahead; earliest on top</text>
+<line x1="330" y1="800" x2="230" y2="900" stroke="#7c3aed" stroke-width="2"/>
+<line x1="330" y1="800" x2="430" y2="900" stroke="#7c3aed" stroke-width="2"/>
+<rect x="282" y="780" width="96" height="40" rx="20" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<text x="330.0" y="806.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="600" fill="#111827" text-anchor="middle">t = 25</text>
+<rect x="182" y="880" width="96" height="40" rx="20" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<text x="230.0" y="906.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="600" fill="#111827" text-anchor="middle">t = 31</text>
+<rect x="382" y="880" width="96" height="40" rx="20" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<text x="430.0" y="906.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="600" fill="#111827" text-anchor="middle">t = 1000</text>
+<line x1="330" y1="696" x2="330" y2="636" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+<text x="345.0" y="672.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#374151" text-anchor="start">moves into the wheel once t &lt; now + 8</text>
+<rect x="690" y="150" width="870" height="540" rx="16" fill="#f8fafc" stroke="#111827" stroke-width="2"/>
+<text x="720.0" y="194.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="22" font-weight="700" fill="#111827" text-anchor="start">Inside one timestep:  now = 12  (slot 4)</text>
+<text x="720.0" y="220.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#6b7280" text-anchor="start">One bucket (a std::vector&lt;Event&gt;) per region, emptied in this order:</text>
+<rect x="720" y="242" width="665" height="122" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="750" cy="282" r="16" fill="#2563eb"/>
+<text x="750.0" y="288.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="776.0" y="289.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="start">Active</text>
+<text x="740.0" y="324.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#374151" text-anchor="start">gate outputs, clocks, inputs</text>
+<rect x="950" y="264" width="132" height="78" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="1016.0" y="296.0" font-family="'DejaVu Sans Mono', monospace" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">AND2</text>
+<text x="1016.0" y="324.0" font-family="'DejaVu Sans Mono', monospace" font-size="16" font-weight="400" fill="#374151" text-anchor="middle">Y → 1</text>
+<rect x="1095" y="264" width="132" height="78" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="1161.0" y="296.0" font-family="'DejaVu Sans Mono', monospace" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">NOT5</text>
+<text x="1161.0" y="324.0" font-family="'DejaVu Sans Mono', monospace" font-size="16" font-weight="400" fill="#374151" text-anchor="middle">Y → 0</text>
+<rect x="1240" y="264" width="132" height="78" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="1306.0" y="296.0" font-family="'DejaVu Sans Mono', monospace" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">clk</text>
+<text x="1306.0" y="324.0" font-family="'DejaVu Sans Mono', monospace" font-size="16" font-weight="400" fill="#374151" text-anchor="middle">→ 1</text>
+<path d="M1385,280 C1447,280 1447,326 1391,326" fill="none" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+<text x="1449.0" y="300.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#374151" text-anchor="start">delta cycle</text>
+<text x="1449.0" y="320.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#6b7280" text-anchor="start">(zero delay)</text>
+<rect x="720" y="382" width="665" height="122" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<circle cx="750" cy="422" r="16" fill="#d97706"/>
+<text x="750.0" y="428.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="776.0" y="429.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="start">Update</text>
+<text x="740.0" y="464.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#374151" text-anchor="start">flip-flop / register outputs</text>
+<rect x="950" y="404" width="132" height="78" rx="10" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+<text x="1016.0" y="436.0" font-family="'DejaVu Sans Mono', monospace" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">DFF0</text>
+<text x="1016.0" y="464.0" font-family="'DejaVu Sans Mono', monospace" font-size="16" font-weight="400" fill="#374151" text-anchor="middle">Q → 1</text>
+<rect x="1095" y="404" width="132" height="78" rx="10" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+<text x="1161.0" y="436.0" font-family="'DejaVu Sans Mono', monospace" font-size="17" font-weight="700" fill="#111827" text-anchor="middle">DFF0</text>
+<text x="1161.0" y="464.0" font-family="'DejaVu Sans Mono', monospace" font-size="16" font-weight="400" fill="#374151" text-anchor="middle">QN → 0</text>
+<rect x="720" y="522" width="665" height="122" rx="12" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+<circle cx="750" cy="562" r="16" fill="#059669"/>
+<text x="750.0" y="568.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="776.0" y="569.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="start">Monitor</text>
+<text x="740.0" y="604.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#374151" text-anchor="start">read-only observers</text>
+<rect x="950" y="544" width="422" height="78" rx="10" fill="none" stroke="#059669" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="1161.0" y="589.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#6b7280" text-anchor="middle" font-style="italic">empty in this example</text>
+<rect x="690" y="715" width="870" height="255" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="720.0" y="755.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="start">Settling a timestep, then moving on</text>
+<circle cx="734" cy="793" r="13" fill="#374151"/>
+<text x="734.0" y="798.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="760.0" y="799.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#1f2937" text-anchor="start">Empty the first non-empty bucket: Active, then Update, then Monitor.</text>
+<circle cx="734" cy="833" r="13" fill="#374151"/>
+<text x="734.0" y="838.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="760.0" y="839.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#1f2937" text-anchor="start">Each event fires. A gate with zero delay schedules back into this timestep;</text>
+<text x="760.0" y="869.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#1f2937" text-anchor="start">with delay d it schedules into the slot for now + d.</text>
+<circle cx="734" cy="909" r="13" fill="#374151"/>
+<text x="734.0" y="914.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="760.0" y="915.0" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#1f2937" text-anchor="start">Repeat until all three buckets are empty, then jump now to the next busy slot.</text>
+</svg>
